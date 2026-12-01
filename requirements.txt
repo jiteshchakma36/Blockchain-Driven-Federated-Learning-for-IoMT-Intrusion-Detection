@@ -1,0 +1,8 @@
+# Python 3.11 or 3.12 recommended (3.13 needs tensorflow>=2.20)
+tensorflow>=2.16
+numpy
+pandas
+scikit-learn
+imbalanced-learn
+matplotlib
+joblib
